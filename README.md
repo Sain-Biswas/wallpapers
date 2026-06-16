@@ -79,6 +79,6 @@ If you are the owner of any wallpaper and want it removed, please open an issue.
 
 ## Credits
 
-Maintained with ❤️ by the community.
+Maintained by [Sain-Biswas](https://github.com/Sain-Biswas).
 
 Big thanks to all the original creators of each wallpaper.
